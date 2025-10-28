@@ -1,4 +1,3 @@
-
 class Task:
     def __init__(self, title, description, deadline):
         self.title = title
